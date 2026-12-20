@@ -1,34 +1,31 @@
-# Transactions API
+# API de Transações Financeiras
 
-A simple and efficient Node.js REST API designed to track financial transactions, manage income and expenses, and categorize them using custom tags.
+API REST em Node.js projetada para registrar transações financeiras, controlar receitas e despesas e categorizá-las com tags personalizadas.
 
-## 🚀 Features
+## Funcionalidades
 
-- **Transaction Tracking**: Log financial movements with amounts, dates, types (income/expense), and descriptions.
-- **Tag Categorization**: Group transactions using flexible tags (e.g., "Food", "Salary", "Rent") to understand spending habits.
-- **Automated Database Setup**: Includes built-in seeding scripts to initialize the application with predefined tags.
+- **Controle de Transações**: registra movimentações financeiras com valor, data, tipo (entrada/saída) e descrição.
+- **Categorização por Tags**: agrupa transações usando tags flexíveis (ex.: "Alimentação", "Salário", "Aluguel") para facilitar o acompanhamento financeiro.
+- **Configuração Automatizada do Banco**: inclui scripts de seed para inicializar a aplicação com tags pré-cadastradas.
 
----
-
-## 🛠️ Tech Stack
+## Tecnologias
 
 - **Runtime**: Node.js
 - **Framework**: Express.js
-- **Database**: PostgreSQL / MySQL (via Sequelize ORM)
-- **Database Management**: Sequelize
+- **Banco de Dados**: PostgreSQL / MySQL (via Sequelize ORM)
+- **ORM**: Sequelize
 
----
-
-## 📁 Project Structure
+## Estrutura do Projeto
 
 ```text
-Transactions_api-main/
+Transactions_api/
 ├── src/
-│   ├── config/       # Database connection setup
-│   ├── controllers/  # Business logic and database operations
-│   ├── models/       # Sequelize schema definitions (Transactions, Tags)
-│   ├── router/       # Express HTTP route mappings
-│   └── seeds/        # Initial data seeding scripts (e.g., seedTags.js)
-├── app.js            # Main server file
-├── .env.example      # Environment variables template
-└── package.json      # Node.js dependencies and run scripts
+│   ├── config/       # Configuração de conexão com o banco
+│   ├── controllers/  # Regras de negócio e operações no banco
+│   ├── models/       # Definição dos modelos no Sequelize (Transactions, Tags)
+│   ├── router/       # Mapeamento das rotas HTTP
+│   └── seeds/        # Scripts de carga inicial (ex.: seedTags.js)
+├── app.js            # Arquivo principal do servidor
+├── .env.example      # Modelo de variáveis de ambiente
+└── package.json      # Dependências e scripts de execução
+```
