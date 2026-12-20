@@ -2,7 +2,7 @@
 
 API REST em **Node.js + Express + Sequelize + MySQL** integrada a um **dashboard financeiro responsivo** em **React 19 + Vite + SCSS + shadcn/ui** para controle de receitas, despesas e tags de classificação.
 
-> **Demo interativa (GitHub Pages):** [https://reisidalt-sc.github.io/transactions_api/](https://reisidalt-sc.github.io/transactions_api/)  
+> **Demo interativa (GitHub Pages):** [https://reisidalt-sc.github.io/Transactions_api/](https://reisidalt-sc.github.io/Transactions_api/)  
 > *No GitHub Pages o dashboard roda em modo demonstração no navegador (`localStorage`), permitindo testar todas as telas e operações de criar, editar, filtrar e excluir sem precisar de um servidor MySQL local.*
 
 ---
