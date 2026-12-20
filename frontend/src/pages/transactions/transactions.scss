@@ -1,0 +1,27 @@
+.transactions_page {
+  .select_filter {
+    width: 100%;
+
+    @media (min-width: 640px) {
+      width: 210px;
+    }
+  }
+
+  .count_badge {
+    font-size: 0.85rem;
+    color: var(--grey--font);
+  }
+
+  .value_cell {
+    font-weight: 600;
+    white-space: nowrap;
+
+    &.is_revenue {
+      color: var(--success--color);
+    }
+
+    &.is_expense {
+      color: var(--danger--color);
+    }
+  }
+}

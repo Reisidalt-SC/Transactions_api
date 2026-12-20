@@ -1,0 +1,44 @@
+.stat_card {
+  .above_area {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    & span {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--grey--font);
+    }
+
+    & i {
+      font-size: 1.15rem;
+      color: var(--grey--font);
+    }
+  }
+
+  .value_area {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    & strong {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary--color);
+
+      &.is_positive {
+        color: var(--success--color);
+      }
+
+      &.is_negative {
+        color: var(--danger--color);
+      }
+    }
+
+    & p {
+      font-size: 0.8rem;
+      color: var(--grey--font);
+    }
+  }
+}
